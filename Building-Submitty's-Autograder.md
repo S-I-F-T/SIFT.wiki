@@ -13,3 +13,7 @@ We would like a script able to install an arbitrary version of the Submitty auto
 This file defines the cmake build system for Submitty's autograder. We hope to use this to build the autograder for the user's computer. However, it is not intended to install just the autograder. As such, we need to make several modifications to the script beforehand:
 
 - `__INSTALL__FILLIN_SUBMITTY_INSTALL_DIR__` and `__INSTALL__FILLIN_SUBMITTY_DATA_DIR__`: these are `sed`ed out in the install scripts.
+
+# Requirements
+
+- `tclap`: c++ command line argument library
